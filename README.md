@@ -1,2 +1,6 @@
-# Digital-Transformation-Blueprints
-Blueprints for digital modernization, ROI frameworks, KPI dashboards, and security lifecycle management.
+/Modernization-Blueprints
+/ROI-Frameworks
+/KPI-Dashboards
+/Security-Lifecycle
+/Asset-Management
+
